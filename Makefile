@@ -14,7 +14,7 @@ build:
 	docker build -t uno-online .
 
 up: build
-	docker run --rm --name uno-online -p 5173:5173 -p 3001:3001 -e PORT=3001 -e DB_PATH=/data/uno.sqlite -e WEB_HOST=0.0.0.0 -v uno-data:/data uno-online
+	docker run --rm --name uno-online -p 9991:5173 -e PORT=3001 -e DB_PATH=/data/uno.sqlite -e WEB_HOST=0.0.0.0 -v uno-data:/data uno-online
 
 down:
 	docker rm -f uno-online 2>/dev/null || true

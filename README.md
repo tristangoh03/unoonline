@@ -21,7 +21,7 @@ Install Docker and Make, then from this folder run:
 make up
 ```
 
-Open `http://localhost:5173`. The container runs the Vite frontend and Hono API together. Stop it with `make down`; the SQLite database remains in the `uno-data` Docker volume. To delete the database too, run `docker volume rm uno-data`.
+Open `http://localhost:9991`. The container runs the Vite frontend and Hono API together; only the web port is exposed to the host. Stop it with `make down`; the SQLite database remains in the `uno-data` Docker volume. To delete the database too, run `docker volume rm uno-data`.
 
 ## Project layout
 
