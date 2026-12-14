@@ -3,5 +3,8 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  server: { proxy: { '/api': 'http://localhost:3001' } },
+  server: {
+    host: process.env.WEB_HOST ?? '127.0.0.1',
+    proxy: { '/api': 'http://localhost:3001' },
+  },
 })

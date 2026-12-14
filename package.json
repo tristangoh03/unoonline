@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "concurrently -k -n api,web -c blue,green \"npm:dev:api\" \"npm:dev:web\"",
     "dev:api": "tsx server/index.ts",
-    "dev:web": "vite --host 127.0.0.1",
+    "dev:web": "vite",
     "build": "tsc -b && vite build",
     "start": "tsx server/index.ts"
   },

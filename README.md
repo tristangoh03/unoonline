@@ -13,6 +13,16 @@ npm run dev
 
 Open the Vite address shown in the terminal (usually `http://localhost:5173`). The API listens on port 3001 and Vite forwards `/api` requests to it. Use a second browser window to join the room you create.
 
+## Run in Docker
+
+Install Docker and Make, then from this folder run:
+
+```sh
+make up
+```
+
+Open `http://localhost:5173`. The container runs the Vite frontend and Hono API together. Stop it with `make down`; the SQLite database remains in the `uno-data` Docker volume. To delete the database too, run `docker volume rm uno-data`.
+
 ## Project layout
 
 - `client/` contains the React screens, API calls, session storage, and styles.
